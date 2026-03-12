@@ -1,0 +1,15 @@
+fastapi
+uvicorn
+sqlalchemy
+psycopg2-binary
+scikit-learn
+python-socketio
+pandas
+requests
+python-dotenv
+openpyxl
+jinja2
+geoalchemy2
+matplotlib
+seaborn
+joblib
